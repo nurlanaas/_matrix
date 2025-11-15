@@ -1,1 +1,2 @@
-# _matrix
+# _matrix  
+Implementation of the matrix.h library.   
